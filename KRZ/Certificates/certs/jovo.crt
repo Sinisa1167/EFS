@@ -1,0 +1,111 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number: 1 (0x1)
+        Signature Algorithm: sha1WithRSAEncryption
+        Issuer: C=BA, ST=RS, L=Banja Luka, O=Elektrotehnicki fakultet, OU=CA_tijelo, CN=CA/emailAddress=ca@mail.com
+        Validity
+            Not Before: Jan 31 14:25:14 2025 GMT
+            Not After : Jan 29 14:25:14 2035 GMT
+        Subject: C=BA, ST=RS, O=ETF, OU=SI, CN=Jovo/emailAddress=jovo@mail.com
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:e6:12:68:9c:f7:2c:19:b7:fe:7a:21:0c:ef:34:
+                    4a:39:58:bb:77:82:75:dc:3c:cf:bc:98:4e:93:ea:
+                    e4:ff:35:d0:6a:a5:92:5a:e5:42:55:ef:ef:9f:f4:
+                    4f:29:90:6a:c9:3f:3c:0a:dc:28:e4:72:b0:95:8c:
+                    54:f4:1e:9f:db:e5:51:5e:97:14:0f:a6:5f:03:02:
+                    55:c0:a9:e3:38:de:9b:d7:1d:25:f7:28:88:d9:4f:
+                    88:dd:1a:c3:f8:dd:dd:e1:cb:ef:ca:67:a0:5b:b9:
+                    1a:68:e4:80:d3:be:e5:ce:8d:dd:c9:77:e9:d6:0a:
+                    6b:0f:2e:7b:e5:82:05:32:96:dd:e4:b3:0b:3e:d8:
+                    e3:2b:63:d3:f2:17:2a:3a:a9:69:0c:b9:ee:2c:7d:
+                    18:29:5b:e7:ac:3b:b9:fd:3f:77:f2:47:6a:49:bb:
+                    15:cd:af:4a:c9:ca:80:59:23:78:ab:8a:0b:19:08:
+                    0c:67:05:2c:f5:cf:5f:28:18:fb:67:83:4a:ac:01:
+                    53:98:f0:18:51:f8:06:ac:ca:ff:c4:2d:15:f2:3c:
+                    ca:82:35:2d:48:e3:9e:39:c2:f6:52:9f:93:8f:8e:
+                    59:51:23:8f:97:89:fd:56:98:1d:ff:27:ef:da:3a:
+                    b5:e6:17:a4:15:d9:57:94:4e:79:8f:98:81:61:47:
+                    53:99
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            X509v3 Key Usage: 
+                Digital Signature, Non Repudiation, Key Encipherment
+            X509v3 Extended Key Usage: 
+                TLS Web Client Authentication
+            Netscape Comment: 
+                OpenSSL Generated Certificate
+            X509v3 Subject Key Identifier: 
+                49:53:3B:FC:6B:B2:B9:69:08:62:07:0E:FE:E3:D2:8E:3E:37:7D:3D
+            X509v3 Authority Key Identifier: 
+                27:D8:58:4E:09:29:86:8E:9D:9E:50:B4:65:F7:99:E7:91:91:D5:6C
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://192.168.21.89/rootcrl.pem
+    Signature Algorithm: sha1WithRSAEncryption
+    Signature Value:
+        84:04:5a:c4:77:ff:10:6d:bf:dc:8a:e4:88:d0:f4:63:f6:c0:
+        5b:92:5a:21:13:78:5d:46:fe:31:57:fe:a9:93:17:c4:0b:f8:
+        ad:17:0e:0d:ec:3c:e2:e8:18:e1:b8:52:97:3f:f5:48:cc:ad:
+        d3:f4:cf:37:1d:b8:cc:13:0f:da:e8:ab:de:6e:42:a5:85:b7:
+        e7:cf:a2:fe:c1:86:9a:71:cd:8c:a1:93:0d:55:95:32:61:20:
+        d4:c3:97:56:82:0a:76:8e:cb:6e:61:b7:a2:32:21:2e:0e:cc:
+        73:16:f1:ed:68:a9:ea:0b:45:93:a6:5e:16:e1:0b:39:47:0b:
+        82:02:d8:ef:eb:a6:86:30:fa:c9:aa:24:23:51:ca:8d:fc:a6:
+        1e:33:d8:97:2f:d1:b1:2e:0c:79:b1:0f:68:a0:6f:e1:a8:95:
+        4e:d0:38:68:7c:ac:6f:36:55:4a:ec:4d:41:5d:ea:fe:84:be:
+        37:7e:8b:1f:43:95:f8:09:ba:cf:e6:07:22:4d:a7:84:66:56:
+        09:57:50:9c:a8:7f:06:fd:18:86:77:af:90:6d:51:ed:1d:13:
+        8f:54:94:49:1d:47:e7:e1:94:5a:34:be:58:70:a2:12:9b:07:
+        06:15:16:dd:dd:b4:f3:cf:69:5b:fa:5c:59:aa:e7:97:4b:96:
+        f3:32:8e:be:66:69:33:09:e9:9c:df:0f:18:5a:5a:a2:0e:5c:
+        bb:77:4d:f0:94:48:08:bc:2b:b5:bd:c2:5c:f8:69:3e:d9:65:
+        f2:7d:58:d7:6a:9e:11:f3:0e:8f:74:89:e4:6a:84:35:e8:76:
+        70:74:3a:16:af:b0:35:20:cf:2e:a4:f3:24:9e:32:ce:bf:2e:
+        b6:4c:dc:0c:03:b3:aa:f1:dc:42:08:94:81:9c:9c:c9:71:e7:
+        8a:86:5e:92:54:ac:29:4d:23:bf:d6:63:40:60:8e:26:fe:60:
+        56:6f:3b:0e:43:a6:a7:ad:b3:7b:10:71:6b:ec:b8:05:55:87:
+        c6:d0:ac:64:7b:eb:e0:d9:a8:e1:7b:e2:7b:9a:0c:5c:3b:f3:
+        25:fd:1d:36:b4:5c:05:08:9f:9d:4d:2e:c3:82:76:94:e8:75:
+        59:54:5d:92:e0:1a:e1:05:00:37:5f:f5:d7:2b:76:93:b6:05:
+        80:91:7a:a6:9e:b7:97:f0:b3:57:d5:2e:c1:0b:15:aa:49:cb:
+        3e:31:e4:bb:3f:1d:91:29:59:07:70:fc:02:2b:72:7f:ad:4e:
+        18:95:d0:5a:d2:ac:5a:4d:33:c2:82:cc:28:65:43:ea:8d:51:
+        86:a5:c6:2b:3b:5c:fb:c1:f2:52:b2:4e:df:3e:10:b5:6d:bc:
+        b3:ab:34:9f:3f:9a:cb:45
+-----BEGIN CERTIFICATE-----
+MIIFPzCCAyegAwIBAgIBATANBgkqhkiG9w0BAQUFADCBjzELMAkGA1UEBhMCQkEx
+CzAJBgNVBAgTAlJTMRMwEQYDVQQHEwpCYW5qYSBMdWthMSEwHwYDVQQKExhFbGVr
+dHJvdGVobmlja2kgZmFrdWx0ZXQxEjAQBgNVBAsUCUNBX3RpamVsbzELMAkGA1UE
+AxMCQ0ExGjAYBgkqhkiG9w0BCQEWC2NhQG1haWwuY29tMB4XDTI1MDEzMTE0MjUx
+NFoXDTM1MDEyOTE0MjUxNFowYjELMAkGA1UEBhMCQkExCzAJBgNVBAgTAlJTMQww
+CgYDVQQKEwNFVEYxCzAJBgNVBAsTAlNJMQ0wCwYDVQQDEwRKb3ZvMRwwGgYJKoZI
+hvcNAQkBFg1qb3ZvQG1haWwuY29tMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIB
+CgKCAQEA5hJonPcsGbf+eiEM7zRKOVi7d4J13DzPvJhOk+rk/zXQaqWSWuVCVe/v
+n/RPKZBqyT88Ctwo5HKwlYxU9B6f2+VRXpcUD6ZfAwJVwKnjON6b1x0l9yiI2U+I
+3RrD+N3d4cvvymegW7kaaOSA077lzo3dyXfp1gprDy575YIFMpbd5LMLPtjjK2PT
+8hcqOqlpDLnuLH0YKVvnrDu5/T938kdqSbsVza9KycqAWSN4q4oLGQgMZwUs9c9f
+KBj7Z4NKrAFTmPAYUfgGrMr/xC0V8jzKgjUtSOOeOcL2Up+Tj45ZUSOPl4n9Vpgd
+/yfv2jq15hekFdlXlE55j5iBYUdTmQIDAQABo4HRMIHOMAkGA1UdEwQCMAAwCwYD
+VR0PBAQDAgXgMBMGA1UdJQQMMAoGCCsGAQUFBwMCMCwGCWCGSAGG+EIBDQQfFh1P
+cGVuU1NMIEdlbmVyYXRlZCBDZXJ0aWZpY2F0ZTAdBgNVHQ4EFgQUSVM7/GuyuWkI
+YgcO/uPSjj43fT0wHwYDVR0jBBgwFoAUJ9hYTgkpho6dnlC0ZfeZ55GR1WwwMQYD
+VR0fBCowKDAmoCSgIoYgaHR0cDovLzE5Mi4xNjguMjEuODkvcm9vdGNybC5wZW0w
+DQYJKoZIhvcNAQEFBQADggIBAIQEWsR3/xBtv9yK5IjQ9GP2wFuSWiETeF1G/jFX
+/qmTF8QL+K0XDg3sPOLoGOG4Upc/9UjMrdP0zzcduMwTD9roq95uQqWFt+fPov7B
+hppxzYyhkw1VlTJhINTDl1aCCnaOy25ht6IyIS4OzHMW8e1oqeoLRZOmXhbhCzlH
+C4IC2O/rpoYw+smqJCNRyo38ph4z2Jcv0bEuDHmxD2igb+GolU7QOGh8rG82VUrs
+TUFd6v6Evjd+ix9DlfgJus/mByJNp4RmVglXUJyofwb9GIZ3r5BtUe0dE49UlEkd
+R+fhlFo0vlhwohKbBwYVFt3dtPPPaVv6XFmq55dLlvMyjr5maTMJ6ZzfDxhaWqIO
+XLt3TfCUSAi8K7W9wlz4aT7ZZfJ9WNdqnhHzDo90ieRqhDXodnB0OhavsDUgzy6k
+8ySeMs6/LrZM3AwDs6rx3EIIlIGcnMlx54qGXpJUrClNI7/WY0Bgjib+YFZvOw5D
+pqets3sQcWvsuAVVh8bQrGR76+DZqOF74nuaDFw78yX9HTa0XAUIn51NLsOCdpTo
+dVlUXZLgGuEFADdf9dcrdpO2BYCReqaet5fws1fVLsELFapJyz4x5Ls/HZEpWQdw
+/AIrcn+tThiV0FrSrFpNM8KCzChlQ+qNUYalxis7XPvB8lKyTt8+ELVtvLOrNJ8/
+mstF
+-----END CERTIFICATE-----
